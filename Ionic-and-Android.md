@@ -20,35 +20,24 @@ command: `ant-version`
 Go and download the Android SDK:
 It is not required to download Android Studio, but the Standalone Android SDK is required:
 http://developer.android.com/sdk/installing/index.html?pkg=tools
-
 Add Android to PATH
 Open up your environment variables setting and add the full path to both the adt-bundle/sdk/platform-tools/ folder and the adt-bundle/sdk/tools/ folder to the end of your PATH variable:
-
 Android Env
-You should be able to open a new cmd.exe instance, and run android to see the list of android targets you can install.
-Go ahead and install version 22 for now.
+You should be able to open a new cmd.exe instance, and run android to see the list of android targets you can install. Go ahead and install version 22 for now.
 
 4. Install or update Node.js
-Download the most recent version of Node.js. If you are running an older version of Node, make sure to update it because older versions had issues with npm.
-
-As with the other commands, nodejs should now function in cmd.exe but just to be careful, add the full path to the bin folder in Node to your PATH, which will look something like C:\Program Files\nodejs\bin.
+Download the most recent version of Node.js. If you are running an older version of Node, make sure to update it because older versions had issues with npm. As with the other commands, nodejs should now function in cmd.exe but just to be careful, add the full path to the bin folder in Node to your PATH, which will look something like C:\Program Files\nodejs\bin.
 
 5. Install Cordova
-Open a new cmd.exe window, and run:
-
-`$ npm install -g cordova`
+Open a new cmd.exe window, and run: `$ npm install -g cordova`
         
 6. Install Ionic
-In the same cmd.exe window, run:
-
-`$ npm install -g ionic`
+In the same cmd.exe window, run: `$ npm install -g ionic`
         
 7. Start a project
 Now that everything is installed, we can finally create an Ionic project! Go ahead and run:
-
-`$ ionic start myapp`
-`$ ionic platform add android`
-        
+`$ ionic start myapp
+$ ionic platform add android`
 Which should complete. If you run into an issue with an error related to plugman (a Cordova issue), you’ll need to manually create the folder $USER\AppData\Local\Temp\plugman\git and run it again.
 
 8. Build, test, deploy!
